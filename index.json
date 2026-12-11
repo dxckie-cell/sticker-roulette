@@ -8,13 +8,26 @@
       "description": "Sends a random sticker or emoji, or one of your favorite emojis.",
       "author": "OTKUSteyler aka btmc727",
       "channels": {
-        "latest": "1.0.3"
+        "latest": "1.0.4"
       },
       "versions": {
         "1.0.3": {
           "url": "https://dxckie-cell.github.io/sticker-roulette/pool/com.otkusteyler.stickerroulette@1.0.3.zip",
           "sha256": "643814660d93f0a1a3034cfa4d460a15dad531f2fb05f09606f8aad7986b8f7a",
           "size": 2685,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.4": {
+          "url": "https://dxckie-cell.github.io/sticker-roulette/pool/com.otkusteyler.stickerroulette@1.0.4.zip",
+          "sha256": "f47a4333206048d2764bb2a194a6d01dcc4a0e5a59bc82496c600ea15b8dd64b",
+          "size": 2835,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
